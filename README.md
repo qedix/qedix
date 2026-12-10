@@ -34,6 +34,5 @@ Measured across **490 unseen open-source pull requests** (OWASP A01 Access Contr
 
 We continuously run Qedix on open-source TypeScript projects and disclose verified Critical/High findings **privately** to maintainers before any public advisory (100% static source-code analysis — zero live probing of production services).
 
-- **Hardened with Qedix:** [SveltyCMS](https://github.com/SveltyCMS/SveltyCMS) *(and additional open-source TypeScript maintainers listed once their advisories/releases are publicly published)*
 - **Questions, re-verification, or coordinated disclosure:** `info@qohere.in`
 - **Website:** [https://qedix.qohere.ai](https://qedix.qohere.ai) · [https://qohere.ai](https://qohere.ai)
