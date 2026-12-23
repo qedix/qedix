@@ -1,38 +1,58 @@
 # Qedix by Qohere
 
-**Production-safety security checks for TypeScript & JavaScript pull requests.**
+**Production-safety security checks for multi-language pull requests.**
 
-Automated GitHub pull-request security built for TypeScript backends. Catches multi-tenant IDOR, RBAC, authentication, SSRF, crypto, and injection flaws traditional scanners miss — without PR alert spam.
+Automated GitHub PR security for human and AI-authored code across multiple languages — commit-verified evidence and 1-click GitHub fix suggestions before merge.
 
-[![Install Qedix Free on GitHub](https://img.shields.io/badge/Install%20Qedix%20on%20GitHub-Free%20Beta-0f3d32?style=for-the-badge&logo=github)](https://github.com/apps/qedix)
-[![Explore Qedix](https://img.shields.io/badge/Explore%20Qedix-qedix.qohere.ai-1a73e8?style=for-the-badge)](https://qedix.qohere.ai)
+[![Install Qedix Free](https://img.shields.io/badge/Install%20GitHub%20App-Free%20Beta-0d6e66?style=for-the-badge&logo=github)](https://qedix.qohere.ai/github/install)
+[![Verified Advisories](https://img.shields.io/badge/Verified%20Advisories-50%2B%20Repos-111318?style=for-the-badge)](https://qedix.qohere.ai/advisories)
+[![Security & Privacy](https://img.shields.io/badge/Security%20%26%20Privacy-Isolated%20Sandboxes-0d6e66?style=for-the-badge)](https://qedix.qohere.ai/security)
 
-> **2-minute install** · **Selected repos only** · **Zero custom rules** · **Never trains on your code**
+> **2-minute install** · **Read-only code access** · **Isolated sandboxes** · **Zero code stored** · **Never trains on your code**
 
 ---
 
 ### Benchmark Performance
 
-Measured across **490 unseen open-source pull requests** (OWASP A01 Access Control, A02 Crypto, A03 Injection) — zero custom rules:
+Measured across **1,477 real-world GitHub pull requests** spanning 56 security classes — zero custom rules:
 
 | Metric | Score | What It Means |
 | :--- | :---: | :--- |
-| **Access Control & Auth Recall** | **70.5%** | Across 32 OWASP A01, IDOR, RBAC & auth classes |
-| **Injection Recall** | **80.8%** | SQLi, NoSQL, command injection, XSS, SSTI & prototype pollution |
-| **Diff Precision** | **96.4%** | Every finding verified against the PR head commit |
-| **Pure False Positives** | **1.2%** | Clean PRs pass quietly without developer alert fatigue |
+| **Production Precision** | **99.7%** | Every finding verified against exact code at the PR head commit |
+| **Clean-PR False Positives** | **0.77%** | Clean pull requests stay quiet with zero developer alert fatigue |
+| **Real-World CVE Recall** | **72.5%** | Catches cross-file IDOR, RBAC, auth, injection, SSRF & crypto flaws |
+| **Verified 1-Click Fixes** | **98.3%** | Syntax-checked patches ready to commit directly on GitHub |
 
 ---
 
-### Works Across Modern JS/TS Backends
+### Verified Open-Source Security Disclosures (`50+` Repos · `37+` Published GHSAs & CVEs)
 
-`Next.js` · `NestJS` · `Express` · `Fastify` · `Hono` · `Koa` · `tRPC` · `GraphQL` · `Prisma` · `Drizzle` · `TypeORM` · `Mongoose` · `Sequelize` · any TypeScript / JavaScript stack
+Selected publicly disclosed and maintainer-credited vulnerabilities discovered with Qedix — [browse the full 50+ archive →](https://qedix.qohere.ai/advisories)
+
+| Project | Stars | Language | Public Proof |
+| :--- | :---: | :---: | :--- |
+| **`mermaid-js/mermaid`** | 91.6k★ | TypeScript | [PR #9353](https://github.com/mermaid-js/mermaid/pull/9353) — Secure-key policy bypass |
+| **`mifi/lossless-cut`** | 47.4k★ | TypeScript | [PR #3298](https://github.com/mifi/lossless-cut/pull/3298) — Template injection & sandbox hardening |
+| **`responsively-org/responsively-app`** | 25.6k★ | TypeScript | [Release v2.0.1](https://github.com/responsively-org/responsively-app/releases/tag/v2.0.1) — TLS bypass & iframe hardening |
+| **`FreshRSS/FreshRSS`** | 16.8k★ | PHP | [PR #9878](https://github.com/FreshRSS/FreshRSS/pull/9878) — Fail-open URI sanitization bypass |
+| **`electerm/electerm`** | 15.9k★ | JavaScript | [GHSA-27q5-52mr-9j8c](https://github.com/electerm/electerm/security/advisories/GHSA-27q5-52mr-9j8c) — Origin bypass, RCE & SFTP traversal |
+| **`JustArchiNET/ArchiSteamFarm`** | 13.9k★ | C# / .NET | [Release 7.0.1.6](https://github.com/JustArchiNET/ArchiSteamFarm/releases/tag/7.0.1.6) — IPC origin bypass & path traversal |
+| **`browserslist/browserslist`** | 13.6k★ | JavaScript | [PR #978](https://github.com/browserslist/browserslist/pull/978) — Quadratic memory DoS fix |
+| **`spring-projects/spring-ai`** | 9.7k★ | Java | [CVE-2026-123888](https://spring.io/security/cve-2026-123888) — Official Spring CVE (metadata filter bypass) |
+| **`OpenOSINT/OpenOSINT`** | 2.1k★ | Python | [GHSA-6rqg-r9wj-92j9](https://github.com/OpenOSINT/OpenOSINT/security/advisories/GHSA-6rqg-r9wj-92j9) — SSRF / arbitrary file access |
+| **`atinux/nuxt-auth-utils`** | 1.6k★ | TypeScript | [Release v0.6.4](https://github.com/atinux/nuxt-auth-utils/releases/tag/v0.6.4) — 2 Critical + 1 High OAuth/WebAuthn bypasses |
+
+---
+
+### Supported Languages & Ecosystems
+
+`TypeScript` · `JavaScript` · `Python` · `Go` · `Java` · `Kotlin` · `C# / .NET` · `Rust` · `PHP` · `Ruby` · `Swift` · `IaC / Shell`
 
 ---
 
 ### Responsible Open-Source Security Research
 
-We continuously run Qedix on open-source TypeScript projects and disclose verified Critical/High findings **privately** to maintainers before any public advisory (100% static source-code analysis — zero live probing of production services).
+We continuously run Qedix on open-source multi-language repositories and disclose verified security findings **privately** to maintainers before any public advisory (100% static source-code analysis in isolated sandboxes — zero live probing of production services, strict embargo compliance).
 
-- **Questions, re-verification, or coordinated disclosure:** `info@qohere.in`
-- **Website:** [https://qedix.qohere.ai](https://qedix.qohere.ai) · [https://qohere.ai](https://qohere.ai)
+- **Coordinated disclosure & engineering support:** `info@qohere.in`
+- **Links:** [qedix.qohere.ai](https://qedix.qohere.ai) · [Verified Advisories](https://qedix.qohere.ai/advisories) · [Security & Privacy](https://qedix.qohere.ai/security) · [Documentation](https://qedix.qohere.ai/docs) · [Qohere](https://qohere.ai)
