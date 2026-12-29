@@ -5,7 +5,7 @@
 Automated GitHub PR security for human and AI-authored code across multiple languages — commit-verified evidence and 1-click GitHub fix suggestions before merge.
 
 [![Install Qedix Free](https://img.shields.io/badge/Install%20GitHub%20App-Free%20Beta-0d6e66?style=for-the-badge&logo=github)](https://qedix.qohere.ai/github/install)
-[![Verified Advisories](https://img.shields.io/badge/Verified%20Advisories-50%2B%20Repos-111318?style=for-the-badge)](https://qedix.qohere.ai/advisories)
+[![Verified Advisories](https://img.shields.io/badge/Verified%20Advisories-65%2B%20Repos-111318?style=for-the-badge)](https://qedix.qohere.ai/advisories)
 [![Security & Privacy](https://img.shields.io/badge/Security%20%26%20Privacy-Isolated%20Sandboxes-0d6e66?style=for-the-badge)](https://qedix.qohere.ai/security)
 
 > **2-minute install** · **Read-only code access** · **Isolated sandboxes** · **Zero code stored** · **Never trains on your code**
@@ -25,9 +25,9 @@ Measured across **1,477 real-world GitHub pull requests** spanning 56 security c
 
 ---
 
-### Verified Open-Source Security Disclosures (`50+` Repos · `37+` Published GHSAs & CVEs)
+### Verified Open-Source Security Disclosures (`65+` Repos · `56+` Published GHSAs & CVEs)
 
-Selected publicly disclosed and maintainer-credited vulnerabilities discovered with Qedix — [browse the full 50+ archive →](https://qedix.qohere.ai/advisories)
+Selected publicly disclosed and maintainer-credited vulnerabilities discovered with Qedix — [browse the full 65+ archive →](https://qedix.qohere.ai/advisories)
 
 | Project | Stars | Language | Public Proof |
 | :--- | :---: | :---: | :--- |
@@ -38,7 +38,9 @@ Selected publicly disclosed and maintainer-credited vulnerabilities discovered w
 | **`electerm/electerm`** | 15.9k★ | JavaScript | [GHSA-27q5-52mr-9j8c](https://github.com/electerm/electerm/security/advisories/GHSA-27q5-52mr-9j8c) — Origin bypass, RCE & SFTP traversal |
 | **`JustArchiNET/ArchiSteamFarm`** | 13.9k★ | C# / .NET | [Release 7.0.1.6](https://github.com/JustArchiNET/ArchiSteamFarm/releases/tag/7.0.1.6) — IPC origin bypass & path traversal |
 | **`browserslist/browserslist`** | 13.6k★ | JavaScript | [PR #978](https://github.com/browserslist/browserslist/pull/978) — Quadratic memory DoS fix |
-| **`spring-projects/spring-ai`** | 9.7k★ | Java | [CVE-2026-123888](https://spring.io/security/cve-2026-123888) — Official Spring CVE (metadata filter bypass) |
+| **`spring-projects/spring-ai`** | 9.7k★ | Java | [CVE-2026-123888](https://qedix.qohere.ai/advisories/cve-2026-123888) — Official Spring CVE (metadata filter bypass) |
+| **`langchain4j/langchain4j`** | 7.0k★ | Java | [GHSA-g9px-85h7-m7f6](https://github.com/langchain4j/langchain4j/security/advisories/GHSA-g9px-85h7-m7f6) — 4 published advisories (SQLi, MCP redirect, JSONPath) |
+| **`ash-project/ash`** | 2.6k★ | Elixir | [CVE-2026-155842](https://qedix.qohere.ai/advisories/cve-2026-155842) — 3 official MITRE CVEs (field-policy bypasses) |
 | **`OpenOSINT/OpenOSINT`** | 2.1k★ | Python | [GHSA-6rqg-r9wj-92j9](https://github.com/OpenOSINT/OpenOSINT/security/advisories/GHSA-6rqg-r9wj-92j9) — SSRF / arbitrary file access |
 | **`atinux/nuxt-auth-utils`** | 1.6k★ | TypeScript | [Release v0.6.4](https://github.com/atinux/nuxt-auth-utils/releases/tag/v0.6.4) — 2 Critical + 1 High OAuth/WebAuthn bypasses |
 
