@@ -14,7 +14,7 @@ Automated GitHub PR security for human and AI-authored code across multiple lang
 
 ### Benchmark Performance
 
-Measured across **1,477 real-world GitHub pull requests** spanning 56 security classes — zero custom rules:
+Measured across **1,477 real-world GitHub pull requests** spanning 56 security classes — zero custom rules ([full benchmarks & Access Control proof →](https://qedix.qohere.ai/benchmarks) · [public benchmark repo →](https://github.com/qedix/access-control-pr-benchmarks)):
 
 | Metric | Score | What It Means |
 | :--- | :---: | :--- |
