@@ -39,7 +39,7 @@ Selected publicly disclosed and maintainer-credited vulnerabilities discovered w
 | **`JustArchiNET/ArchiSteamFarm`** | 13.9k★ | C# / .NET | [Release 7.0.1.6](https://github.com/JustArchiNET/ArchiSteamFarm/releases/tag/7.0.1.6) — IPC origin bypass & path traversal |
 | **`browserslist/browserslist`** | 13.6k★ | JavaScript | [PR #978](https://github.com/browserslist/browserslist/pull/978) — Quadratic memory DoS fix |
 | **`spring-projects/spring-ai`** | 9.7k★ | Java | [CVE-2026-123888](https://qedix.qohere.ai/advisories/cve-2026-123888) — Official Spring CVE (metadata filter bypass) |
-| **`langchain4j/langchain4j`** | 13.6k★ | Java | [GHSA-g9px-85h7-m7f6](https://github.com/langchain4j/langchain4j/security/advisories/GHSA-g9px-85h7-m7f6) — 4 published advisories (SQLi, MCP redirect, JSONPath) |
+| **`langchain4j/langchain4j`** | 13.6k★ | Java | [GHSA-g9px-85h7-m7f6](https://qedix.qohere.ai/advisories/ghsa-g9px-85h7-m7f6) — 4 published advisories (SQLi, MCP redirect, JSONPath) |
 | **`ash-project/ash`** | 2.6k★ | Elixir | [CVE-2026-155842](https://qedix.qohere.ai/advisories/cve-2026-155842) · [CVE-2026-140865](https://qedix.qohere.ai/advisories/cve-2026-140865) · [CVE-2026-154312](https://qedix.qohere.ai/advisories/cve-2026-154312) — 3 official MITRE CVEs |
 | **`OpenOSINT/OpenOSINT`** | 2.1k★ | Python | [GHSA-6rqg-r9wj-92j9](https://qedix.qohere.ai/advisories/ghsa-6rqg-r9wj-92j9) — SSRF / arbitrary file access |
 | **`atinux/nuxt-auth-utils`** | 1.6k★ | TypeScript | [Release v0.6.4](https://github.com/atinux/nuxt-auth-utils/releases/tag/v0.6.4) — 2 Critical + 1 High OAuth/WebAuthn bypasses |
