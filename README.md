@@ -56,6 +56,12 @@ Selected publicly disclosed and maintainer-credited vulnerabilities discovered w
 - [Broken Access Control & RBAC Field Study (60+ Open-Source Audits)](https://qedix.qohere.ai/guides/broken-access-control-multi-tenant-rbac-open-source-study) — Real multi-tenant, RBAC & field-policy bypasses caught pre-merge
 - [Authentication, OAuth & MCP Proxy Security for PRs](https://qedix.qohere.ai/guides/authentication-oauth-mcp-proxy-bypasses-pull-requests) — Proxy normalization, loopback auth & MCP credential leaks
 - [Qedix vs. Pattern SAST & AI PR Reviewers (1,477 PR Benchmark)](https://qedix.qohere.ai/guides/qedix-vs-traditional-sast-and-ai-reviewers) — 99.7% precision, 0.77% clean-PR false positives
+- [Low False Positive PR Security Scanner (0.77% FP Rate)](https://qedix.qohere.ai/guides/low-false-positive-pr-security-scanner) — Stop PR alert fatigue across 1,477 real GitHub PRs with 99.7% precision
+- [AI-Generated Code & Coding-Agent PR Security Checks](https://qedix.qohere.ai/guides/ai-generated-code-pr-security-checks) — Scan coding-agent & GitHub App PRs while skipping noisy bump bots
+- [Private PR Security Scanning for Public GitHub Repos](https://qedix.qohere.ai/guides/private-security-scanning-public-github-repos) — Dashboard-only Private mode keeps zero-days 100% silent on GitHub
+- [Next.js App Router, Server Actions & Prisma PR Security](https://qedix.qohere.ai/guides/nextjs-server-actions-prisma-pr-security) — Catch unprotected `"use server"` actions, Prisma IDOR & proxy bypasses
+- [C# / .NET, ASP.NET Core & SignalR PR Security Checks](https://qedix.qohere.ai/guides/csharp-dotnet-aspnet-signalr-pr-security) — SignalR dynamic claims, EF Core SQLi & path traversal (backed by ABP 14.5k★)
+- [PHP, Rust & Elixir Pull Request Security Checks](https://qedix.qohere.ai/guides/php-rust-elixir-pull-request-security) — Backed by FreshRSS, Rector, Ash (3 CVEs), rustrak & gosub-sonar
 - [GitHub App Permissions & Trust Model](https://qedix.qohere.ai/docs/permissions) — Exact read-only scopes, isolated sandboxes, and zero code retention
 - [Qedix Documentation](https://qedix.qohere.ai/docs) — 2-minute GitHub App setup and workflow reference
 
